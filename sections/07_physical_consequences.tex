@@ -1,1 +1,617 @@
 \section{Conditional Physical Consequences}
+
+The constructions in this section are conditional.
+
+They do not add new assumptions to rescue the theorem program. They describe what familiar infrared physics would follow if the native carrier, causal geometry, reciprocal coupling, and holonomy gates of the preceding section are satisfied.
+
+\subsection{A finite reciprocal quantum walk}
+
+The six-state reciprocal triality register admits the schematic factorization
+\[
+\mathbb C^3\otimes\mathbb C^2,
+\]
+where the first factor carries triality and the second carries reciprocity.
+
+Let
+\[
+d=I_3\otimes\sigma_x
+\]
+denote reciprocal exchange.
+
+Let $r$ advance one reciprocal orientation around triality and reverse the other. A coherent reciprocal mixing family can then be written
+\[
+C(\alpha)
+=
+\exp(i\alpha d)
+=
+\cos\alpha\,I+i\sin\alpha\,d.
+\]
+
+A candidate one-step unitary is
+\[
+U(\alpha)=rC(\alpha).
+\]
+
+The parameter $\alpha$ is not fixed here. In particular, no preferred value such as $\pi/4$ is assumed without a native selection theorem.
+
+After Fourier decomposition of the triality coordinate, the elementary two-state block has the form
+\[
+U(k,\alpha)
+=
+e^{ik\sigma_z}
+e^{i\alpha\sigma_x}.
+\]
+
+If its eigenphases are $\pm\theta$, then
+\[
+\boxed{
+\cos\theta(k)
+=
+\cos\alpha\cos k.
+}
+\]
+
+This exact finite dispersion relation supplies a concrete model for the proposed relation between propagation and reciprocal closure.
+
+\subsection{Mass as reciprocal closure gap}
+
+Near
+\[
+k=0,
+\qquad
+\alpha=0,
+\]
+the dispersion satisfies
+\[
+\theta^2
+=
+k^2+\alpha^2
++
+O(k^4,k^2\alpha^2,\alpha^4).
+\]
+
+Introduce physical calibration scales
+\[
+p=\frac{\hbar k}{\ell_*},
+\qquad
+E=\frac{\hbar\theta}{\tau_*},
+\qquad
+c=\frac{\ell_*}{\tau_*}.
+\]
+
+Then the leading infrared relation is
+\[
+E^2
+\approx
+c^2p^2
++
+\left(
+\frac{\hbar\alpha}{\tau_*}
+\right)^2.
+\]
+
+Identifying
+\[
+mc^2
+=
+\frac{\hbar|\alpha|}{\tau_*}
+\]
+gives
+\[
+\boxed{
+E^2
+=
+c^2p^2+m^2c^4
+}
+\]
+to leading order.
+
+In this interpretation, mass is not an additional substance attached to the propagating state.
+
+It is the spectral cost of reciprocal recurrence.
+
+The gapless limit
+\[
+\alpha\rightarrow0
+\]
+is massless propagation.
+
+Nonzero reciprocal coupling opens a rest-frequency gap.
+
+\subsection{Weyl and Dirac limits}
+
+If the protected carrier supports the three native Clifford generators required by Gate 3, the gapless infrared Hamiltonian has Weyl form
+\[
+H_{\rm W}
+=
+c\,\boldsymbol{\sigma}\cdot\mathbf p.
+\]
+
+A single complex two-component carrier is therefore naturally chiral.
+
+A conventional massive Dirac sector requires reciprocal pairing of opposite chiral sectors. On
+\[
+\mathbb C^2\oplus\mathbb C^2,
+\]
+the effective Hamiltonian takes the form
+\[
+H_{\rm D}
+=
+c\,\boldsymbol{\alpha}\cdot\mathbf p
++
+\beta mc^2.
+\]
+
+The proposed interpretation is consequently
+\[
+\text{massless propagation}
+=
+\text{unpaired chiral transport},
+\]
+while
+\[
+\text{massive propagation}
+=
+\text{reciprocally closed chiral transport}.
+\]
+
+This is a structural hypothesis, not an identification of any specific finite state with a known particle.
+
+\subsection{Rest mass and inertial mass}
+
+The finite walk gives a second mass diagnostic away from the exactly gapless point.
+
+For fixed nonzero $\alpha$ and small $k$,
+\[
+\theta(k)
+=
+\alpha
++
+\frac12\cot\alpha\,k^2
++
+O(k^4).
+\]
+
+Subtracting the rest phase gives
+\[
+\delta E
+=
+\frac{\hbar}{2\tau_*}
+\cot\alpha\,k^2.
+\]
+
+Using
+\[
+p=\frac{\hbar k}{\ell_*},
+\]
+this may be written
+\[
+\delta E
+=
+\frac{p^2}{2m_{\rm eff}},
+\]
+with
+\[
+m_{\rm eff}
+=
+\frac{\hbar\tau_*}{\ell_*^2}\tan\alpha
+=
+\frac{\hbar}{c^2\tau_*}\tan\alpha.
+\]
+
+The gap mass is
+\[
+m_{\rm gap}
+=
+\frac{\hbar\alpha}{c^2\tau_*}.
+\]
+
+Hence
+\[
+\frac{m_{\rm eff}}{m_{\rm gap}}
+=
+\frac{\tan\alpha}{\alpha}
+\longrightarrow1
+\]
+as
+\[
+\alpha\longrightarrow0.
+\]
+
+The equality of inertial and rest mass is therefore a possible infrared critical result rather than an identity imposed at the microscopic scale.
+
+Whether the native realization law actually selects such a critical regime is an open theorem question.
+
+\subsection{The slow quantum sector}
+
+A slowly varying coarse amplitude on the relational graph should admit an equation of the form
+\[
+i\hbar\dot\psi_v
+=
+-\kappa(\Delta_G\psi)_v
++
+V_v\psi_v
++
+\cdots,
+\]
+where $\Delta_G$ is the appropriate coarse graph Laplacian.
+
+Write
+\[
+\psi_v
+=
+R_v e^{iS_v/\hbar}.
+\]
+This magnitude-phase decomposition is the finite analogue of the Madelung representation of
+Schrodinger dynamics \cite{madelung1927hydro}.
+
+
+Separating magnitude and phase gives a finite continuity equation together with a phase equation containing the graph analogue of quantum potential,
+\[
+\boxed{
+Q_v^{(G)}
+=
+-\kappa
+\frac{(\Delta_G R)_v}{R_v}.
+}
+\]
+
+In a smooth limit,
+\[
+Q^{(G)}
+\longrightarrow
+-\frac{\hbar^2}{2m}
+\frac{\nabla^2R}{R},
+\]
+provided the coarse Laplacian and coupling have the required continuum normalization.
+
+The classical regime is therefore not the disappearance of quantum phase.
+
+It is the regime in which amplitude-curvature corrections become small relative to phase transport.
+
+\subsection{Hamilton-Jacobi and geodesic motion}
+
+Let
+\[
+\Psi
+=
+A e^{iS/\hbar}.
+\]
+
+If the native infrared dispersion converges to the Lorentzian mass shell, then the leading phase satisfies
+\[
+g^{\mu\nu}
+\partial_\mu S
+\partial_\nu S
+=
+m^2c^2.
+\]
+
+For massless propagation,
+\[
+g^{\mu\nu}
+\partial_\mu S
+\partial_\nu S
+=
+0.
+\]
+
+The characteristics of these Hamilton-Jacobi equations are geodesics of the emergent metric,
+as in the standard relativistic Hamilton-Jacobi description \cite{wald1984gr}.
+
+For a freely propagating massive excitation,
+\[
+S
+=
+-mc^2\int d\tau.
+\]
+
+The multiplicative factor $m$ does not change the stationary path. This supplies a candidate route to universal free fall once one common emergent geometry has already been established.
+
+The equivalence principle is not thereby proved at the finite level. It appears as an infrared consequence of one shared proper-time functional.
+
+\subsection{Operational time and distance}
+
+The theory does not identify global event count with time.
+
+A physical clock is a stable recurrent subsystem whose accumulated phase provides a local duration standard.
+
+If a clock excitation of calibrated energy $E_C$ accumulates phase
+\[
+\Delta\theta_C,
+\]
+its proper-time reading is
+\[
+\Delta\tau
+=
+\frac{\hbar}{E_C}
+\Delta\theta_C.
+\]
+
+Radar distance can then be defined operationally by a round-trip null exchange:
+\[
+d
+=
+\frac{c}{2}
+(\tau_+-\tau_-).
+\]
+
+Equivalently,
+\[
+d
+=
+\frac{\hbar c}{2E_C}
+\Delta\theta_C.
+\]
+
+Distance is therefore not identified with raw graph distance or raw accumulated action.
+
+It is reconstructed from causal propagation and calibrated recurrence.
+
+\subsection{Gauge structure from causally silent freedom}
+
+The finite theory already distinguishes physical receipts from changes of representative that leave those receipts unchanged.
+
+This suggests a general definition.
+
+Let
+\[
+\mathcal A_{\rm real}
+\]
+denote the algebra of realization observables.
+
+A transformation $g$ is gauge when
+\[
+gOg^{-1}=O
+\]
+for all
+\[
+O\in\mathcal A_{\rm real}.
+\]
+
+Gauge freedom is therefore internal transformation invisible to realized causal observables.
+
+For a finite internal fibre, transport along a causal edge
+\[
+x\rightarrow y
+\]
+may carry a connection element
+\[
+U_{yx}.
+\]
+
+Under a change of internal frame,
+\[
+U_{yx}
+\longrightarrow
+g_yU_{yx}g_x^{-1}.
+\]
+
+The ordered product around a loop,
+\[
+H(C)
+=
+\prod_{e\in C}^{\longrightarrow}U_e,
+\]
+is the corresponding holonomy. Discrete gauge transport through link variables and closed-loop
+observables has a standard lattice-gauge precedent \cite{wilson1974confinement}.
+
+The proposal is that internal gauge field strength is the infrared description of nontrivial causally silent finite holonomy.
+
+No Standard Model gauge group is assumed here.
+
+The native closure category must determine which internal symmetry, if any, survives.
+
+\subsection{Charge and coupling}
+
+If a surviving gauge group $G$ is reconstructed from the finite realization category, charges are representation data of $G$.
+
+They should therefore emerge from protected closure sectors rather than from numerical labels attached to graph vertices.
+
+A candidate charge lattice has the form
+\[
+\Lambda_Q
+=
+\ker_{\mathbb Z} A_Q
+\]
+for an integer closure matrix $A_Q$ derived from the native grammar.
+
+Its Smith normal form can reveal primitive integer charges, torsion sectors, and possible anomaly constraints.
+
+Coupling strengths require an additional calculation.
+
+They should arise from the stiffness of the realization law under gauge-sector deformation, or equivalently from the local distinguishability cost of changing the corresponding holonomy.
+
+A coupling constant is therefore not expected to be a visually suggestive graph ratio.
+
+It is an infrared response coefficient.
+
+\subsection{Curvature as registered holonomy}
+
+If Gate 10 succeeds, finite closure receipts converge to a curvature operator
+\[
+\mathcal R:
+\Lambda^2(V)
+\rightarrow
+\Lambda^2(V).
+\]
+
+For a four-dimensional Lorentzian tangent space,
+\[
+\dim\Lambda^2(V)=6.
+\]
+
+This provides a natural possible role for a six-component closure register.
+
+The Riemann operator must satisfy the usual algebraic symmetries of four-dimensional
+Lorentzian curvature \cite{wald1984gr} and decompose into
+\[
+20
+=
+10+9+1
+\]
+independent components:
+\[
+\text{Weyl}
+\oplus
+\text{trace-free Ricci}
+\oplus
+\text{scalar curvature}.
+\]
+
+Relative to a timelike observer, the Weyl part can be encoded by
+\[
+Q_{ij}
+=
+E_{ij}+iB_{ij},
+\]
+a complex symmetric trace-free $3\times3$ matrix.
+
+This supplies a sharp future test of the finite holonomy data: the coarse curvature sector should reproduce the correct ten-real-dimensional Weyl structure without that structure being inserted manually.
+
+\subsection{Finite Bianchi identity}
+
+The primitive conservation statement should remain finite and group-valued.
+
+For an elementary closed three-cell $C$, transport all oriented face holonomies to one base point and require
+\[
+\boxed{
+\prod_{f\subset\partial C}^{\longrightarrow}
+P_fH_f^{\epsilon_f}P_f^{-1}
+=
+I.
+}
+\]
+
+For weak holonomy,
+\[
+H_f
+=
+\exp(\Omega_f),
+\]
+the Baker-Campbell-Hausdorff expansion gives the continuum shadow
+\[
+D\Omega=0.
+\]
+
+With metric compatibility, contraction yields the standard contracted Bianchi consequence
+\cite{wald1984gr},
+\[
+\nabla^aG_{ab}=0.
+\]
+
+The continuum Bianchi identity would then be inherited from exact finite closure rather than imposed as an independent differential identity.
+
+\subsection{Geometry and realized action}
+
+The gravitational bridge requires two independently conserved quantities.
+
+The geometric ledger is
+\[
+G_{ab},
+\]
+derived from curvature and Bianchi closure.
+
+The realized-action ledger is
+\[
+T_{ab},
+\]
+derived from coarse flux of registered physical action.
+
+Only after both are independently defined may one seek
+\[
+G_{ab}
++
+\Lambda g_{ab}
+=
+\kappa_G T_{ab}.
+\]
+
+If the infrared theory is Einsteinian,
+\[
+\kappa_G
+=
+\frac{8\pi G}{c^4}.
+\]
+
+The tensor form and the coupling normalization are separate theorem problems.
+
+The finite Bianchi identity may strongly constrain the allowed geometric tensor, but it cannot by itself determine Newton's constant.
+
+\subsection{Vacuum and cosmological response}
+
+Vacuum is not identified with absence of finite activity.
+
+A vacuum state is instead a realization sector with no net registered matter charge while retaining the background admissibility and closure structure of the law.
+
+The cosmological constant, if present, should therefore arise as a residual scalar term compatible with
+\[
+\nabla^aG_{ab}=0,
+\]
+not as an assumed microscopic substance.
+
+Quantum Relativity leaves open whether large-scale accelerated expansion requires such a term, a state-dependent history effect, a boundary condition, or no modification beyond the recovered infrared geometry.
+
+That question belongs to empirical cosmology, not to the definition of the finite mechanics.
+
+\subsection{Strong curvature}
+
+The continuum curvature approximation must eventually fail when elementary loop holonomies are no longer close to the identity.
+
+A natural invariant control parameter is
+\[
+\epsilon
+\sim
+\ell_*^2
+\|\mathcal R\|.
+\]
+
+For
+\[
+\epsilon\ll1,
+\]
+smooth differential geometry should be accurate.
+
+For
+\[
+\epsilon\sim1,
+\]
+the exact finite holonomy becomes the more fundamental description.
+
+This distinction is important near strong curvature.
+
+A horizon need not correspond to large local curvature, while a classical singularity may correspond to failure of smooth geometric continuation.
+
+The finite question is instead whether the registered realization history remains extendable.
+
+Let
+\[
+\operatorname{Ext}(H)
+\]
+denote the admissible extensions of a registered history $H$.
+
+A candidate finite singularity-resolution criterion is
+\[
+\operatorname{Ext}(H)\neq\varnothing
+\]
+even where the continuum metric description ceases to be valid.
+
+Finite state space alone does not prove this condition.
+
+It must be tested.
+
+\subsection{Claim boundary}
+
+Every result in this section depends on prior theorem gates.
+
+The exact finite walk dispersion can be studied directly, but its interpretation as relativistic particle propagation requires the protected carrier and geometry agreement.
+
+The graph quantum potential does not by itself prove the Schrodinger equation is fundamental.
+
+A six-component closure register does not by itself prove that it is physical curvature.
+
+A conserved geometric tensor does not by itself derive Einstein gravity.
+
+The purpose of these constructions is to make the physical conjecture calculable.
+
+The next section states the conditions under which the conjecture must be weakened, rejected, or left unresolved.

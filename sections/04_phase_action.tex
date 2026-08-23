@@ -1,1 +1,502 @@
 \section{Phase, Action, and Quantum Structure}
+
+Quantum Relativity does not begin by assuming a complex Hilbert space, a canonical commutator, or a dimensionful quantum of action. The proposed route begins from the finite reciprocal triality already present in the realization grammar.
+
+\subsection{Complex structure from triality}
+
+Let $R$ denote the nontrivial real triality action on an irreducible two-dimensional sector. Then
+\[
+R^3=I,
+\qquad
+R\neq I.
+\]
+On the nontrivial sector the minimal polynomial is
+\[
+R^2+R+I=0.
+\]
+
+Define
+\[
+J=\frac{2R+I}{\sqrt{3}}.
+\]
+Then
+\[
+J^2
+=
+\frac{4R^2+4R+I}{3}
+=
+-I.
+\]
+
+Thus the real triality plane carries a complex structure:
+\[
+J^2=-I.
+\]
+
+We may therefore define multiplication by $i$ through
+\[
+iv:=Jv.
+\]
+
+Complex arithmetic is not inserted at this step. It is the natural scalar language of oriented real triality.
+
+\subsection{Reciprocity as conjugation}
+
+Let $D$ denote a reciprocal involution satisfying
+\[
+D^2=I,
+\qquad
+DRD=R^{-1}.
+\]
+
+Using
+\[
+R^{-1}=R^2=-R-I,
+\]
+we obtain
+\[
+DJD=-J.
+\]
+
+Relative to the complex structure defined by $J$, reciprocity therefore reverses the sign of $i$:
+\[
+i\longmapsto -i.
+\]
+
+Equivalently, reciprocity acts anti-complex-linearly and is represented as complex conjugation on the triality plane.
+
+The primitive pair is therefore
+\[
+\text{triality}
+\longrightarrow
+\text{complex phase},
+\]
+\[
+\text{reciprocity}
+\longrightarrow
+\text{conjugation}.
+\]
+
+This is a finite algebraic result once the stated representation assumptions hold. Its physical interpretation remains conjectural.
+
+\subsection{Invariant norm}
+
+On an irreducible reciprocal triality plane, a positive quadratic form invariant under the finite symmetry is unique up to scale.
+
+Writing
+\[
+\psi=x+iy,
+\]
+the invariant magnitude is therefore
+\[
+\|\psi\|^2
+\propto
+x^2+y^2
+=
+\psi\bar\psi.
+\]
+
+Triality changes phase while preserving this magnitude:
+\[
+|\omega\psi|^2=|\psi|^2,
+\qquad
+\omega=e^{2\pi i/3}.
+\]
+
+Reciprocity also preserves it:
+\[
+|\bar\psi|^2=|\psi|^2.
+\]
+
+The finite grammar therefore separates
+\[
+\text{orientation-sensitive phase}
+\]
+from
+\[
+\text{orientation-insensitive quadratic magnitude}.
+\]
+
+\subsection{Unresolved alternatives and interference}
+
+If unresolved alternatives compose additively,
+\[
+\psi=\psi_1+\psi_2,
+\]
+then
+\[
+|\psi|^2
+=
+|\psi_1|^2
++
+|\psi_2|^2
++
+2\operatorname{Re}
+(\psi_1\bar\psi_2).
+\]
+
+Interference follows from complex addition and the invariant quadratic norm.
+
+For three equal triality alternatives,
+\[
+\psi
+=
+a(1+\omega+\omega^2)
+=
+0.
+\]
+
+Thus a perfectly balanced three-phase contribution can have zero resultant amplitude even when its individual contributions are nonzero.
+
+This motivates a recurring principle of the conjecture:
+\begin{quote}
+Common loading need not be actionable. Relational contrast can survive in phase and determine realization weight.
+\end{quote}
+
+\subsection{Quadratic realization weight}
+
+The realization measure introduced in Section 3 is not assumed to have Born form.
+
+Instead, we ask what follows if the native admissibility structure supplies a complex inner product and if realization weight satisfies a small set of symmetry and composition requirements.
+
+Let
+\[
+W(\psi)\ge0
+\]
+be the unnormalized realization weight associated with an admissibility vector $\psi$.
+
+Assume:
+
+\begin{enumerate}
+\item \textbf{Phase invariance.}
+For every phase $\theta$,
+\[
+W(e^{i\theta}\psi)=W(\psi).
+\]
+
+\item \textbf{Unitary invariance.}
+If $U$ is a change of admissibility basis preserving the native inner product, then
+\[
+W(U\psi)=W(\psi).
+\]
+
+\item \textbf{Orthogonal additivity.}
+For mutually exclusive orthogonal sectors,
+\[
+\langle\psi,\phi\rangle=0,
+\]
+the weight of their unresolved direct sum satisfies
+\[
+W(\psi\oplus\phi)
+=
+W(\psi)+W(\phi).
+\]
+
+\item \textbf{Regularity.}
+The weight is continuous in the invariant magnitude.
+\end{enumerate}
+
+The first two conditions imply that $W$ can depend only on
+\[
+\|\psi\|.
+\]
+
+It is convenient to use squared magnitude as the argument. Define
+\[
+F(x)
+=
+W(\psi)
+\qquad
+\text{whenever}
+\qquad
+x=\|\psi\|^2.
+\]
+
+For orthogonal $\psi$ and $\phi$,
+\[
+\|\psi\oplus\phi\|^2
+=
+\|\psi\|^2+\|\phi\|^2.
+\]
+
+Orthogonal additivity therefore gives
+\[
+F(x+y)=F(x)+F(y),
+\qquad
+x,y\ge0.
+\]
+
+Thus $F$ satisfies the additive Cauchy equation on the nonnegative reals.
+
+Continuity excludes the pathological non-linear solutions, leaving
+\[
+F(x)=Cx
+\]
+for some constant
+\[
+C\ge0.
+\]
+
+Hence
+\[
+\boxed{
+W(\psi)=C\|\psi\|^2.
+}
+\]
+
+For a mutually exclusive family of admissible branches
+\[
+\psi_f
+=
+B_{f|H}\psi,
+\]
+normalization gives
+\[
+\mu_H(f|\psi)
+=
+\frac{
+\|\psi_f\|^2
+}{
+\sum_g\|\psi_g\|^2
+}.
+\]
+
+If the conservative branching relation
+\[
+\sum_g
+B_{g|H}^{\dagger}B_{g|H}
+=
+I
+\]
+holds, then
+\[
+\sum_g\|\psi_g\|^2
+=
+\|\psi\|^2,
+\]
+so
+\[
+\boxed{
+\mu_H(f|\psi)
+=
+\frac{
+\|B_{f|H}\psi\|^2
+}{
+\|\psi\|^2
+}.
+}
+\]
+
+This is the Born form.
+
+\subsubsection{What has and has not been derived}
+
+This characterization is deliberately narrower than Gleason's theorem, which derives the trace form of additive measures on projection lattices under its own dimensional and regularity assumptions \cite{gleason1957measures}. We do not invoke Gleason's theorem as a derivation for the native two-component carrier.
+
+The quadratic exponent has not been inserted into the weight function.
+
+It follows from:
+
+\[
+\text{unitary invariance}
++
+\text{orthogonal additivity}
++
+\text{continuity}.
+\]
+
+However, this is a characterization theorem, not yet a native derivation of quantum probability from AT4val$[60,6]$.
+
+The remaining burdens are substantial.
+
+The finite realization dynamics must itself supply:
+
+\begin{itemize}
+\item the relevant complex inner product;
+\item the native branch maps $B_{f|H}$;
+\item the orthogonality of persistently distinguishable receipt sectors;
+\item the physical basis-independence required above;
+\item the additivity rule for mutually exclusive realized alternatives.
+\end{itemize}
+
+Only after those properties are derived from the sealed finite law may the Born measure be called native.
+
+The actuality step also remains distinct.
+
+Even if
+\[
+\mu_H(f|\psi)
+=
+\frac{
+\|B_{f|H}\psi\|^2
+}{
+\|\psi\|^2
+}
+\]
+is established, the statement that one particular admissible receipt
+\[
+f
+\]
+becomes actual is still the irreducible realization postulate.
+
+Thus the proposed division of labor is:
+
+\[
+\text{finite mechanics}
+\longrightarrow
+\text{allowed branches},
+\]
+
+\[
+\text{symmetry and composition}
+\longrightarrow
+\text{Born weights},
+\]
+
+\[
+\textsc{REALIZE}
+\longrightarrow
+\text{one registered actuality}.
+\]
+
+\subsection{Finite conjugate structure}
+
+The primitive triality register has a natural clock-shift pair.
+
+For
+\[
+|n\rangle,
+\qquad
+n\in\mathbb Z_3,
+\]
+define
+\[
+Z|n\rangle=\omega^n|n\rangle
+\]
+and
+\[
+X|n\rangle=|n+1\bmod3\rangle.
+\]
+
+Then
+\[
+\boxed{
+ZX=\omega XZ.
+}
+\]
+
+This finite Weyl relation is exact and belongs to the standard finite unitary clock-shift structure \cite{schwinger1960unitary}.
+
+The eigenbases of $Z$ and $X$ are related by the discrete Fourier transform and satisfy
+\[
+|\langle n|k\rangle|^2=\frac13.
+\]
+
+They are mutually unbiased.
+
+A state perfectly sharp in one register is maximally spread across the conjugate register.
+
+The corresponding finite entropic uncertainty relation is
+\[
+H_Z+H_X\ge\log3,
+\]
+the mutually unbiased special case of the Maassen--Uffink bound \cite{maassen1988entropic}.
+
+Quantum complementarity therefore has a finite candidate origin before any continuum position or momentum operator is introduced.
+
+\subsection{Continuum Weyl limit}
+
+For an effective $N$-state cyclic register,
+\[
+Z_NX_N
+=
+e^{2\pi i/N}X_NZ_N.
+\]
+
+If the coarse operators are represented as
+\[
+X_N
+=
+e^{-i\Delta x\,P/\hbar},
+\]
+\[
+Z_N
+=
+e^{i\Delta p\,Q/\hbar},
+\]
+then the central phase becomes
+\[
+e^{i\Delta x\,\Delta p/\hbar}.
+\]
+
+In a large-register, locally smooth limit, the finite Weyl relation approaches the canonical commutator
+\[
+[Q,P]=i\hbar,
+\]
+and therefore
+\[
+\Delta Q\,\Delta P
+\ge
+\frac{\hbar}{2}.
+\]
+
+The finite Weyl relation is the proposed primitive structure. The canonical commutator is an infrared approximation.
+
+\subsection{Phase before dimensionful action}
+
+The finite grammar supplies dimensionless phase.
+
+For a composable history $\Gamma$, let
+\[
+\Phi(\Gamma)
+\]
+denote its additive phase on a chosen lift:
+\[
+\Phi(\Gamma_2\circ\Gamma_1)
+=
+\Phi(\Gamma_2)+\Phi(\Gamma_1).
+\]
+
+Physical action is defined only after calibration:
+\[
+\boxed{
+S(\Gamma)=\hbar\Phi(\Gamma).
+}
+\]
+
+Accordingly, $\hbar$ is interpreted as the universal conversion between relational phase and physical action.
+
+A complete phase winding
+\[
+\Phi=2\pi n
+\]
+corresponds to
+\[
+S=2\pi\hbar n.
+\]
+
+The conjecture therefore does not identify every elementary finite transition with one quantum of action.
+
+The more precise proposal is:
+\begin{quote}
+Finite relational history carries phase winding. Planck's constant calibrates that winding as physical action.
+\end{quote}
+
+\subsection{Claim boundary}
+
+This section derives exact algebraic consequences of an irreducible reciprocal triality sector, including
+\[
+J^2=-I
+\]
+and
+\[
+DJD=-J.
+\]
+
+It also states conditional routes from complex finite transport to interference, quadratic realization weight, finite complementarity, and the continuum Weyl relation.
+
+It does not yet establish that the native AT4val$[60,6]$ realization dynamics realizes the complete quantum structure described here.
+
+That is a theorem target.
+
+The next section asks whether the same finite mechanics can generate an infrared causal geometry rather than merely a quantum phase grammar.
